@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+}
+
+:root {
+  --color-bg: #0a0502;
+  --color-accent: #ff4e00;
+}
+
+body {
+  @apply bg-black text-white antialiased overflow-x-hidden;
+  font-family: var(--font-sans);
+}
+
+.atmosphere {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  transition: all 1s ease-in-out;
+}
+
+/* Clear Sky */
+.bg-clear {
+  background: 
+    radial-gradient(circle at 50% 30%, #3a6bcf 0%, transparent 60%),
+    radial-gradient(circle at 10% 80%, #ffc107 0%, transparent 50%);
+}
+
+/* Cloudy */
+.bg-cloudy {
+  background: 
+    radial-gradient(circle at 50% 30%, #4a5568 0%, transparent 60%),
+    radial-gradient(circle at 10% 80%, #2d3748 0%, transparent 50%);
+}
+
+/* Rainy */
+.bg-rainy {
+  background: 
+    radial-gradient(circle at 50% 30%, #2c5282 0%, transparent 60%),
+    radial-gradient(circle at 10% 80%, #1a365d 0%, transparent 50%);
+}
+
+/* Night */
+.bg-night {
+  background: 
+    radial-gradient(circle at 50% 30%, #1a1c2c 0%, transparent 60%),
+    radial-gradient(circle at 10% 80%, #4a1942 0%, transparent 50%);
+}
+
+.glass-card {
+  @apply bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl;
+}
+
+.glass-input {
+  @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-full px-6 py-3 focus:outline-none focus:ring-2 focus:ring-white/30 transition-all;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}

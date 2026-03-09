@@ -1,0 +1,5 @@
+{
+  "name": "SkyCast Weather",
+  "description": "A beautiful, real-time weather application with atmospheric visuals and accurate forecasts powered by Gemini Search.",
+  "requestFramePermissions": ["geolocation"]
+}
